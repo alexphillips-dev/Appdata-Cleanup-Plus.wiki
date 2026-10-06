@@ -3,6 +3,7 @@ Start by confirming the installed version/channel, hard-refreshing after updates
 
 | Symptom | Likely explanation and next step |
 | --- | --- |
+| Cannot switch from dev to stable; installer says not installing older version or not reinstalling same version | Unraid refused the selected version and kept the installed channel. Follow [Install a same or older version](Installation-and-Updates#install-a-same-or-older-version), including external backups and installed version/URL verification; do not uninstall or edit version files |
 | Too many candidates | Check automatic/manual source roots, stopped-container inventory and Compose verification; compare Details before acting |
 | Expected folder missing | Check filters, ignores, source coverage, saved-template and installed-container references; discovery is not an unrestricted recursive file finder |
 | Blocked with Safe Mode off | Permanent-delete mode does not override ownership, protected paths or incomplete inventory |
